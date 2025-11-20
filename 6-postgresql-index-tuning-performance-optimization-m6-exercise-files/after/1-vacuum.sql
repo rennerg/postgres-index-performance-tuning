@@ -1,0 +1,8 @@
+﻿VACUUM VERBOSE 
+
+SELECT *
+FROM film1
+WHERE film1_id < 10;
+
+DELETE FROM film1
+WHERE film1_id < 100;
